@@ -1,12 +1,12 @@
-## :triangular_flag_on_post: player
-#### :heavy_check_mark: player character
+## 🚩 player
+#### ✔️ player character
 * 움직이는 기능
 * 벽 충돌 감지 기능
 * 씨앗 먹는 기능
 
 
 
-#### :computer: code
+#### 💻 code
 
 <details markdown="1">
 <summary>player.java</summary>
