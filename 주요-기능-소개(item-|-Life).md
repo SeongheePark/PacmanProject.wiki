@@ -1,7 +1,7 @@
-## 🚩 item
-#### ✔️ game item 
+## 🚩 item | Life
+#### ✔️ game item | Life
 * enemy를 멈추게 하는 stopwatch item
-
+* game을 진행할 수 있는 생명 3개 부여
 
 #### 💻 code
 
@@ -53,5 +53,24 @@ public class item extends JLabel{
 		setIcon(item);
 	}
 }
+```
+</details>
+<details markdown="1">
+<summary>PacmanFrame.java</summary>
+
+```java
+public class PacManFrame extends JFrame {
+    private JLabel[] life = new JLabel[3];
+       for (int i = 0; i < life.length; i++) {
+	    life[i] = new JLabel(new ImageIcon("images/life.png"));
+	    life[i].setSize(50, 50);
+		}
+        lifeX = 400;
+        lifeY = 715;
+	for (int i = 0; i < life.length; i++) {
+	    add(life[i]);
+	    life[i].setLocation(lifeX, lifeY);
+	    lifeX += 50;
+		}
 ```
 </details>
