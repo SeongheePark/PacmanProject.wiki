@@ -1,5 +1,5 @@
-## :triangular_flag_on_post: Main Frame
-#### :heavy_check_mark: 화면 frame
+## 🚩 Main Frame
+#### ✔️ 화면 frame
 * 실제 게임과 비슷하게 map 제작
 * map따라 seed 전체 배치
 * player 가운데 배치
@@ -8,7 +8,7 @@
 
 
 
-#### :computer: code
+#### 💻 code
 
 <details markdown="1">
 <summary>PacmanFrame.java</summary>
@@ -409,7 +409,7 @@ public class PacManFrame extends JFrame {
 ```
 </details>
 
-#### :camera: View
+#### 📷 View
 <details markdown="1">
 <summary>image</summary>
 
