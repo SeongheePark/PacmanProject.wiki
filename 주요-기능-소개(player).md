@@ -9,7 +9,7 @@
 #### 💻 code
 
 <details markdown="1">
-<summary>player.java</summary>
+<summary>Player.java</summary>
 
 ```java
 package projectFinish;
@@ -397,7 +397,7 @@ public class Player extends JLabel {
 </details>
 
 <details markdown="1">
-<summary>backgroundPlayerService.java</summary>
+<summary>BackgroundPlayerService.java</summary>
 
 ```java
 package projectFinish;
